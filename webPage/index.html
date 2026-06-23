@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO primario -->
+  <title>Cabañas Tres Ríos | Aventura y Hospedaje en la Amazonía Ecuatoriana</title>
+  <meta name="description"
+    content="Vive la Amazonía ecuatoriana en Cabañas Tres Ríos. Rafting, senderismo, avistamiento de fauna y hospedaje en plena selva donde tres ríos se encuentran." />
+  <meta name="keywords"
+    content="cabañas amazonía ecuador, rafting ecuador, turismo amazónico, hospedaje selva ecuador, tres ríos, aventura amazónica" />
+  <meta name="author" content="Cabañas Tres Ríos" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://renoblue.github.io/tres-rios/" />
+
+  <!-- Open Graph (redes sociales) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cabañas Tres Ríos | Aventura en la Amazonía Ecuatoriana" />
+  <meta property="og:description"
+    content="Rafting, senderismo, fauna salvaje y hospedaje en plena selva amazónica ecuatoriana. Donde tres ríos se encuentran." />
+  <meta property="og:image" content="img/selva.JPG" />
+  <meta property="og:url" content="https://renoblue.github.io/tres-rios/" />
+  <meta property="og:locale" content="es_EC" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cabañas Tres Ríos | Amazonía Ecuatoriana" />
+  <meta name="twitter:description"
+    content="Aventura y descanso donde tres ríos se encuentran en la selva amazónica de Ecuador." />
+  <meta name="twitter:image" content="img/selva.JPG" />
+
+  <!-- Fuentes -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a class="whatsapp-float" href="https://wa.me/5930984000380" target="_blank" rel="noopener"
+    aria-label="Contáctanos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <a href="#hero" class="nav-logo" aria-label="Cabañas Tres Ríos - Inicio">
+      <img src="img/logo.jpeg" alt="Cabañas Tres Ríos" class="nav-logo-img nav-logo-white" />
+      <img src="img/png-3rios-1.png" alt="Cabañas Tres Ríos" class="nav-logo-img nav-logo-color" />
+    </a>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks" role="menubar">
+      <li role="none"><a href="#services" role="menuitem" data-es="Tours" data-en="Trips"
+          onclick="closeMenu()">Excursiones</a></li>
+      <li role="none"><a href="#gallery" role="menuitem" data-es="Galería" data-en="Image Gallery"
+          onclick="closeMenu()">Galería</a></li>
+      <li role="none"><a href="#process" role="menuitem" data-es="¿Cómo reservar?" data-en="How to book?"
+          onclick="closeMenu()">¿Cómo reservar?</a></li>
+      <li role="none"><a href="#contact" role="menuitem" data-es="Contacto" data-en="Contact"
+          onclick="closeMenu()">Contacto</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle" role="group" aria-label="Seleccionar idioma">
+        <button onclick="setLang('es')" id="btn-es" class="active" aria-label="Español">ES</button>
+        <button onclick="setLang('en')" id="btn-en" aria-label="English">EN</button>
+      </div>
+      <a href="#contact" class="nav-cta" data-es="Reservar" data-en="Book Now">Reservar</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Bienvenida">
+    <div class="hero-bg-1" role="presentation"></div>
+    <div class="hero-bg-2" role="presentation"></div>
+    <div class="hero-bg-3" role="presentation"></div>
+    <div class="hero-overlay" role="presentation"></div>
+    <div class="hero-particles" aria-hidden="true">
+      <span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span data-es="Napo · Ecuador" data-en="Napo · Ecuador">Napo · Ecuador</span>
+        <span class="eyebrow-line"></span>
+      </p>
+
+      <div class="hero-slider" id="heroSlider" aria-live="polite">
+        <h1 class="hero-slide active">
+          <span data-es="Siente la" data-en="Feel the">Siente la</span>
+          <em data-es="Selva Viva" data-en="Living Jungle">Selva Viva</em>
+        </h1>
+        <h1 class="hero-slide" aria-hidden="true">
+          <span data-es="Vive la" data-en="Live the">Vive la</span>
+          <em data-es="Aventura Pura" data-en="Pure Adventure">Aventura Pura</em>
+        </h1>
+        <h1 class="hero-slide" aria-hidden="true">
+          <span data-es="Descansa en el" data-en="Rest in the">Descansa en el</span>
+          <em data-es="Corazón del Río" data-en="Heart of the River">Corazón del Río</em>
+        </h1>
+      </div>
+
+      <p class="hero-subtitle">
+        <span
+          data-es="Hotel & Aventura en la Amazonía ecuatoriana. Rafting, naturaleza y descanso donde tres ríos se encuentran."
+          data-en="Hotel & Adventure in the Ecuadorian Amazon. Rafting, nature and rest where three rivers meet.">
+          Hotel & Aventura en la Amazonía ecuatoriana. Rafting, naturaleza y descanso donde tres ríos se encuentran.
+        </span>
+      </p>
+
+      <div class="hero-cta">
+        <a href="#services" class="btn-primary">
+          <span data-es="Explorar Aventuras" data-en="Explore Adventures">Explorar Aventuras</span>
+        </a>
+        <a href="#contact" class="btn-ghost">
+          <span data-es="Hacer una Reserva" data-en="Book a Stay">Hacer una Reserva</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BARRA DE CONFIANZA -->
+  <div class="trust-bar reveal" role="region" aria-label="Nuestros números">
+    <div class="trust-item">
+      <span class="trust-number">3</span>
+      <span class="trust-label" data-es="Ríos Navegables" data-en="Navigable Rivers">Ríos Navegables</span>
+    </div>
+    <div class="trust-divider" role="separator"></div>
+    <div class="trust-item">
+      <span class="trust-number">4</span>
+      <span class="trust-label" data-es="Actividades de Aventura" data-en="Adventure Activities">Actividades de
+        Aventura</span>
+    </div>
+    <div class="trust-divider" role="separator"></div>
+    <div class="trust-item">
+      <span class="trust-number">100%</span>
+      <span class="trust-label" data-es="Guías Locales Nativos" data-en="Native Local Guides">Guías Locales
+        Nativos</span>
+    </div>
+    <div class="trust-divider" role="separator"></div>
+    <div class="trust-item">
+      <span class="trust-number">★ 5.0</span>
+      <span class="trust-label" data-es="Valoración de Huéspedes" data-en="Guest Rating">Valoración de Huéspedes</span>
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+
+
+  <section id="services" aria-label="Nuestros tours y servicios">
+    <div class="section-header reveal">
+      <p class="section-label"></p>
+      <h2 class="section-title">
+        <span data-es="EXCURSIONES" data-en="TRIPS">EXCURSIONES</span>
+      </h2>
+      <p class="section-desc">
+        <span
+          data-es="Cada experiencia está diseñada para conectarte con la naturaleza salvaje. Guías locales expertos que conocen cada rincón de nuestros ríos."
+          data-en="Each experience is designed to connect you with wild nature. Local expert guides who know every corner of our rivers.">
+          Cada experiencia está diseñada para conectarte con la naturaleza salvaje. Guías locales expertos que conocen
+          cada rincón de nuestros ríos.
+        </span>
+      </p>
+    </div>
+
+    <!-- Carrusel -->
+    <div class="flyers-carousel-wrapper reveal">
+      <button class="carousel-nav carousel-prev" id="carouselPrev" aria-label="Anterior">←</button>
+
+      <div class="flyers-carousel" id="flyersCarousel">
+
+        <div class="flyer-slide">
+          <div class="flyer-card" data-src="img/flyers/EcuadorAmzonExperience.png">
+            <div class="flyer-card-img">
+              <img src="img/flyers/EcuadorAmzonExperience.png" alt="Ecuador Amazon Experience" loading="lazy" />
+              <div class="flyer-card-overlay">
+                <span data-es="Ver detalle" data-en="View detail">Ver detalle</span>
+              </div>
+            </div>
+            <div class="flyer-card-info">
+              <h3 class="flyer-card-name" data-es="Ecuador Amazon Experience" data-en="Ecuador Amazon Experience">
+                Ecuador Amazon Experience</h3>
+              <a href="#contact" class="flyer-card-btn">
+                <span data-es="Reservar" data-en="Book Now">Reservar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flyer-slide">
+          <div class="flyer-card" data-src="img/flyers/FullDayRafting.png">
+            <div class="flyer-card-img">
+              <img src="img/flyers/FullDayRafting.png" alt="Full Day Rafting" loading="lazy" />
+              <div class="flyer-card-overlay">
+                <span data-es="Ver detalle" data-en="View detail">Ver detalle</span>
+              </div>
+            </div>
+            <div class="flyer-card-info">
+              <h3 class="flyer-card-name" data-es="Full Day Rafting" data-en="Full Day Rafting">Full Day Rafting</h3>
+              <a href="#contact" class="flyer-card-btn">
+                <span data-es="Reservar" data-en="Book Now">Reservar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flyer-slide">
+          <div class="flyer-card" data-src="img/flyers/FullDaySupExperience.png">
+            <div class="flyer-card-img">
+              <img src="img/flyers/FullDaySupExperience.png" alt="Full Day SUP Experience" loading="lazy" />
+              <div class="flyer-card-overlay">
+                <span data-es="Ver detalle" data-en="View detail">Ver detalle</span>
+              </div>
+            </div>
+            <div class="flyer-card-info">
+              <h3 class="flyer-card-name" data-es="Full Day SUP Experience" data-en="Full Day SUP Experience">Full Day
+                SUP Experience</h3>
+              <a href="#contact" class="flyer-card-btn">
+                <span data-es="Reservar" data-en="Book Now">Reservar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flyer-slide">
+          <div class="flyer-card" data-src="img/flyers/halfDayRafting.png">
+            <div class="flyer-card-img">
+              <img src="img/flyers/halfDayRafting.png" alt="Half Day Rafting" loading="lazy" />
+              <div class="flyer-card-overlay">
+                <span data-es="Ver detalle" data-en="View detail">Ver detalle</span>
+              </div>
+            </div>
+            <div class="flyer-card-info">
+              <h3 class="flyer-card-name" data-es="Half Day Rafting" data-en="Half Day Rafting">Half Day Rafting</h3>
+              <a href="#contact" class="flyer-card-btn">
+                <span data-es="Reservar" data-en="Book Now">Reservar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flyer-slide">
+          <div class="flyer-card" data-src="img/flyers/HalfDaySupExperience.png">
+            <div class="flyer-card-img">
+              <img src="img/flyers/HalfDaySupExperience.png" alt="Half Day SUP Experience" loading="lazy" />
+              <div class="flyer-card-overlay">
+                <span data-es="Ver detalle" data-en="View detail">Ver detalle</span>
+              </div>
+            </div>
+            <div class="flyer-card-info">
+              <h3 class="flyer-card-name" data-es="Half Day SUP Experience" data-en="Half Day SUP Experience">Half Day
+                SUP Experience</h3>
+              <a href="#contact" class="flyer-card-btn">
+                <span data-es="Reservar" data-en="Book Now">Reservar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flyer-slide">
+          <div class="flyer-card" data-src="img/flyers/tourDosRios.png">
+            <div class="flyer-card-img">
+              <img src="img/flyers/tourDosRios.png" alt="Tour Dos Ríos" loading="lazy" />
+              <div class="flyer-card-overlay">
+                <span data-es="Ver detalle" data-en="View detail">Ver detalle</span>
+              </div>
+            </div>
+            <div class="flyer-card-info">
+              <h3 class="flyer-card-name" data-es="Tour Dos Ríos" data-en="Two Rivers Tour">Tour Dos Ríos</h3>
+              <a href="#contact" class="flyer-card-btn">
+                <span data-es="Reservar" data-en="Book Now">Reservar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-nav carousel-next" id="carouselNext" aria-label="Siguiente">→</button>
+    </div>
+
+    <!-- Dots del carrusel -->
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- VISOR FULLSCREEN -->
+  <div class="flyer-viewer" id="flyerViewer" role="dialog" aria-modal="true" aria-label="Ver flyer">
+    <button class="flyer-viewer-close" id="flyerViewerClose" aria-label="Cerrar visor">×</button>
+    <img class="flyer-viewer-img" id="flyerViewerImg" src="" alt="Flyer del servicio" />
+  </div>
+
+  <!-- VISOR FULLSCREEN -->
+  <div class="flyer-viewer" id="flyerViewer" role="dialog" aria-modal="true" aria-label="Ver flyer">
+    <button class="flyer-viewer-close" id="flyerViewerClose" aria-label="Cerrar visor">×</button>
+    <img class="flyer-viewer-img" id="flyerViewerImg" src="" alt="Flyer del servicio" />
+  </div>
+
+
+  <!-- GALERÍA -->
+  <section id="gallery" aria-label="Galería de fotos">
+    <div class="section-header reveal">
+      <p class="section-label"></p>
+      <h2 class="section-title">
+        <span data-es="GALERÍA" data-en="IMAGE GALLERY">GALERÍA</span>
+      </h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item g1">
+        <img src="img/galeria-01.jpg" alt="Río amazónico en Cabañas Tres Ríos" loading="lazy" />
+      </div>
+      <div class="gallery-item g2">
+        <img src="img/galeria-02.jpg" alt="Aventura en la selva" loading="lazy" />
+      </div>
+      <div class="gallery-item g3">
+        <img src="img/galeria-03.jpg" alt="Naturaleza amazónica" loading="lazy" />
+      </div>
+      <div class="gallery-item g4">
+        <img src="img/galeria-04.png" alt="Selva ecuatoriana" loading="lazy" />
+      </div>
+      <div class="gallery-item g5">
+        <img src="img/galeria-05.jpg" alt="Cabaña en la selva" loading="lazy" />
+      </div>
+      <div class="gallery-item g6">
+        <img src="img/galeria-06.jpg" alt="Río en la Amazonía" loading="lazy" />
+      </div>
+      <div class="gallery-item g7">
+        <img src="img/galeria-07.jpg" alt="Fauna amazónica" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="process" aria-label="Cómo reservar">
+    <div class="section-header reveal">
+      <p class="section-label">
+        <span data-es="Así de fácil" data-en="It's this easy">Así de fácil</span>
+      </p>
+      <h2 class="section-title">
+        <span data-es="Tu aventura en 3 pasos" data-en="Your adventure in 3 steps">Tu aventura en 3 pasos</span>
+      </h2>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-step reveal">
+        <div class="process-number" aria-hidden="true">01</div>
+        <div class="process-icon" aria-hidden="true">✉️</div>
+        <h3 class="process-title">
+          <span data-es="Cuéntanos qué buscas" data-en="Tell us what you're looking for">Cuéntanos qué buscas</span>
+        </h3>
+        <p class="process-text">
+          <span
+            data-es="¿Aventura en el río? ¿Paz en la selva? ¿Una experiencia familiar? Escríbenos y diseñamos tu aventura ideal."
+            data-en="River adventure? Peace in the jungle? A family experience? Write to us and we'll design your ideal adventure.">
+            ¿Aventura en el río? ¿Paz en la selva? ¿Una experiencia familiar? Escríbenos y diseñamos tu aventura ideal.
+          </span>
+        </p>
+      </div>
+
+      <div class="process-connector reveal" aria-hidden="true">
+        <div class="connector-line"></div>
+        <div class="connector-dot"></div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-number" aria-hidden="true">02</div>
+        <div class="process-icon" aria-hidden="true">🗺️</div>
+        <h3 class="process-title">
+          <span data-es="Recibe tu plan personalizado" data-en="Get your personalized plan">Recibe tu plan
+            personalizado</span>
+        </h3>
+        <p class="process-text">
+          <span
+            data-es="En menos de 24 horas te enviamos una propuesta a medida. Sin costo, sin presión. Ajustamos todo hasta que sea perfecto."
+            data-en="Within 24 hours we send you a tailored proposal. No cost, no pressure. We adjust everything until it's perfect.">
+            En menos de 24 horas te enviamos una propuesta a medida. Sin costo, sin presión. Ajustamos todo hasta que
+            sea perfecto.
+          </span>
+        </p>
+      </div>
+
+      <div class="process-connector reveal" aria-hidden="true">
+        <div class="connector-line"></div>
+        <div class="connector-dot"></div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-number" aria-hidden="true">03</div>
+        <div class="process-icon" aria-hidden="true">🌿</div>
+        <h3 class="process-title">
+          <span data-es="Vive la experiencia" data-en="Live the experience">Vive la experiencia</span>
+        </h3>
+        <p class="process-text">
+          <span
+            data-es="Llega y disfruta. Nuestros guías locales te acompañan en cada momento para que solo te preocupes de disfrutar la Amazonía."
+            data-en="Arrive and enjoy. Our local guides accompany you every step of the way so you only have to worry about enjoying the Amazon.">
+            Llega y disfruta. Nuestros guías locales te acompañan en cada momento para que solo te preocupes de
+            disfrutar la Amazonía.
+          </span>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="process-cta reveal">
+      <a href="#contact" class="btn-primary">
+        <span data-es="Comenzar mi Aventura" data-en="Start my Adventure">Comenzar mi Aventura</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonials" aria-label="Testimonios de huéspedes">
+    <div class="section-header reveal">
+      <p class="section-label">
+        <span data-es="Lo que dicen nuestros huéspedes" data-en="What our guests say">Lo que dicen nuestros
+          huéspedes</span>
+      </p>
+      <h2 class="section-title">
+        <span data-es="Experiencias que hablan" data-en="Experiences that speak">Experiencias que hablan</span>
+      </h2>
+    </div>
+
+    <div class="testimonials-wrapper reveal">
+      <button class="testimonial-nav prev" id="testimPrev" aria-label="Testimonio anterior">←</button>
+
+      <div class="testimonials-track" id="testimTrack" aria-live="polite">
+
+        <div class="testimonial-card active">
+          <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="testimonial-text">
+            <span
+              data-es='"El rafting fue increíble. Los guías conocen cada corriente, cada piedra del río. Me sentí completamente seguro y al mismo tiempo lleno de adrenalina. Una experiencia que no olvidaré jamás."'
+              data-en='"The rafting was incredible. The guides know every current, every rock in the river. I felt completely safe and at the same time full of adrenaline. An experience I will never forget."'>
+              "El rafting fue increíble. Los guías conocen cada corriente, cada piedra del río. Me sentí completamente
+              seguro y al mismo tiempo lleno de adrenalina. Una experiencia que no olvidaré jamás."
+            </span>
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">CR</div>
+            <div>
+              <div class="testimonial-name">Carlos R.</div>
+              <div class="testimonial-origin" data-es="Quito, Ecuador" data-en="Quito, Ecuador">Quito, Ecuador</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="testimonial-text">
+            <span
+              data-es='"Vinimos en familia con niños de 8 y 12 años. Fue la mejor decisión. Los guías adaptaron todo para ellos y vivimos experiencias únicas en la selva y el río. Regresaremos sin duda."'
+              data-en='"We came as a family with kids ages 8 and 12. Best decision ever. The guides adapted everything for them and we had unique experiences in the jungle and river. We will definitely return."'>
+              "Vinimos en familia con niños de 8 y 12 años. Fue la mejor decisión. Los guías adaptaron todo para ellos y
+              vivimos experiencias únicas en la selva y el río. Regresaremos sin duda."
+            </span>
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">ML</div>
+            <div>
+              <div class="testimonial-name">María L.</div>
+              <div class="testimonial-origin" data-es="Guayaquil, Ecuador" data-en="Guayaquil, Ecuador">Guayaquil,
+                Ecuador</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="testimonial-text">
+            <span
+              data-es='"La cabaña era exactamente lo que imaginaba: en medio de la selva, escuchando el río toda la noche. Desayuno increíble, guías apasionados. Tres Ríos es un tesoro escondido de Ecuador."'
+              data-en='"The cabin was exactly what I imagined: in the middle of the jungle, listening to the river all night. Incredible breakfast, passionate guides. Tres Ríos is a hidden gem of Ecuador."'>
+              "La cabaña era exactamente lo que imaginaba: en medio de la selva, escuchando el río toda la noche.
+              Desayuno increíble, guías apasionados. Tres Ríos es un tesoro escondido de Ecuador."
+            </span>
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">JP</div>
+            <div>
+              <div class="testimonial-name">James P.</div>
+              <div class="testimonial-origin" data-es="Toronto, Canadá" data-en="Toronto, Canada">Toronto, Canadá</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="testimonial-nav next" id="testimNext" aria-label="Siguiente testimonio">→</button>
+    </div>
+
+    <div class="testimonial-dots" id="testimDots" role="tablist" aria-label="Navegación de testimonios">
+      <button class="dot active" onclick="goToTestim(0)" aria-label="Testimonio 1" role="tab"></button>
+      <button class="dot" onclick="goToTestim(1)" aria-label="Testimonio 2" role="tab"></button>
+      <button class="dot" onclick="goToTestim(2)" aria-label="Testimonio 3" role="tab"></button>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact" aria-label="Formulario de contacto">
+    <div class="contact-wrapper">
+
+      <div class="contact-info reveal">
+        <p class="section-label">
+          <span data-es="Hablemos" data-en="Let's talk">Hablemos</span>
+        </p>
+        <h2 class="section-title">
+          <span data-es="Planifica tu Aventura" data-en="Plan Your Adventure">Planifica tu Aventura</span>
+        </h2>
+        <p class="section-desc">
+          <span
+            data-es="Nuestro equipo está listo para diseñar la experiencia perfecta para ti. Escríbenos y te respondemos en menos de 24 horas."
+            data-en="Our team is ready to design the perfect experience for you. Write to us and we'll reply within 24 hours.">
+            Nuestro equipo está listo para diseñar la experiencia perfecta para ti. Escríbenos y te respondemos en menos
+            de 24 horas.
+          </span>
+        </p>
+        <div class="contact-methods">
+          <a class="contact-method" href="https://wa.me/5930984000380" target="_blank" rel="noopener"
+            aria-label="Contáctanos por WhatsApp">
+            <div class="contact-method-icon" aria-hidden="true">💬</div>
+            <div>
+              <div class="contact-method-label">WhatsApp</div>
+              <div class="contact-method-value">+593 098 400 0380</div>
+            </div>
+          </a>
+          <a class="contact-method" href="mailto:info@tresrios.com" aria-label="Envíanos un correo">
+            <div class="contact-method-icon" aria-hidden="true">✉️</div>
+            <div>
+              <div class="contact-method-label">Email</div>
+              <div class="contact-method-value">info@tresrios.com</div>
+            </div>
+          </a>
+          <div class="contact-method">
+            <div class="contact-method-icon" aria-hidden="true">📍</div>
+            <div>
+              <div class="contact-method-label" data-es="Ubicación" data-en="Location">Ubicación</div>
+              <div class="contact-method-value" data-es="Napo, Ecuador" data-en="Napo, Ecuador">Napo, Ecuador
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre" data-es="Nombre" data-en="First Name">Nombre</label>
+            <input id="nombre" type="text" name="nombre" placeholder="Ana" required autocomplete="given-name" />
+          </div>
+          <div class="form-group">
+            <label for="apellido" data-es="Apellido" data-en="Last Name">Apellido</label>
+            <input id="apellido" type="text" name="apellido" placeholder="García" required autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="ana@ejemplo.com" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="interes" data-es="¿Qué te interesa?" data-en="What interests you?">¿Qué te interesa?</label>
+          <select id="interes" name="interes">
+            <option value="" data-es="Selecciona una opción" data-en="Select an option">Selecciona una opción</option>
+            <option value="rafting" data-es="Rafting" data-en="Rafting">Rafting</option>
+            <option value="senderismo" data-es="Senderismo" data-en="Trekking">Senderismo</option>
+            <option value="hospedaje" data-es="Hospedaje" data-en="Lodge Stay">Hospedaje</option>
+            <option value="fauna" data-es="Avistamiento de fauna" data-en="Wildlife Watching">Avistamiento de fauna
+            </option>
+            <option value="paquete" data-es="Paquete completo" data-en="Full Package">Paquete completo</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje" data-es="Mensaje" data-en="Message">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu aventura ideal..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">
+          <span data-es="Enviar Consulta" data-en="Send Inquiry">Enviar Consulta</span>
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="img/png-3rios.png" alt="Cabañas Tres Ríos" class="footer-logo-img" width="120" height="72" />
+        <p class="footer-tagline" data-es="NAPO · Ecuador" data-en="NAPO · Ecuador">NAPO · Ecuador</p>
+      </div>
+      <div class="footer-links" role="navigation" aria-label="Enlaces del footer">
+        <a href="#services" data-es="Excursiones" data-en="Trips">Excursiones</a>
+        <a href="#gallery" data-es="Galería" data-en="Image Gallery">Galería</a>
+        <a href="#process" data-es="¿Cómo reservar?" data-en="How to book?">¿Cómo reservar?</a>
+        <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
+      </div>
+      <div class="footer-social" aria-label="Redes sociales">
+        <a href="#" aria-label="Síguenos en Instagram" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"
+            aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="5" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a href="#" aria-label="Síguenos en Facebook" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+          </svg>
+        </a>
+        <a href="https://wa.me/5930984000380" aria-label="Contáctanos por WhatsApp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-es="© 2026 Cabañas Tres Ríos · Todos los derechos reservados"
+        data-en="© 2026 Cabañas Tres Ríos · All rights reserved">
+        © 2026 Cabañas Tres Ríos · Todos los derechos reservados
+      </span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imágenes">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagen anterior">←</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Imagen siguiente">→</button>
+    <div class="lightbox-counter" id="lightboxCounter" aria-live="polite"></div>
+  </div>
+  
+  <script src="js/main.js"></script>
+</body>
+
+</html>
